@@ -20,13 +20,13 @@ Use it to render, unlock, crawl or enrich any website or domain without running 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Website Antibot API](#website-antibot-api) | `/v2/website/antibot` | 1 | Detect which anti-bot protection protects a website before you scrape. Get the vendor, confidence level, and matching clues from a single URL check. |
-| [Website Crawler API](#website-crawler-api) | `/v2/website/crawler` | 1 | Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice for static or server-rendered HTML; use Rendering or WebUnlocker when JS or anti-bot blocks you. |
-| [Website Email Phone Extractor API](#website-email-phone-extractor-api) | `/v2/website/email_phone_extractor` | 1 | Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms. |
-| [Website Rendering API](#website-rendering-api) | `/v2/website/rendering` | 2 | Render JavaScript-heavy pages in a headless browser and return post-render HTML. Use when Crawler returns empty DOM; escalate to WebUnlocker if bot protection blocks the session. |
-| [Website Screenshot API](#website-screenshot-api) | `/v2/website/screenshot` | 2 | Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup. |
-| [Website Technology API](#website-technology-api) | `/v2/website/technology` | 1 | Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight. |
-| [Website WebUnlocker API](#website-webunlocker-api) | `/v2/website/webunlocker` | 3 | Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains. Combines browser rendering and unlock tooling; use after Crawler and Rendering fail. |
+| [Website Antibot API](#website-antibot-api) | `/v2/website/antibot` | 100 | Detect which anti-bot protection protects a website before you scrape. Get the vendor, confidence level, and matching clues from a single URL check. |
+| [Website Crawler API](#website-crawler-api) | `/v2/website/crawler` | 100 | Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice for static or server-rendered HTML; use Rendering or WebUnlocker when JS or anti-bot blocks you. |
+| [Website Email Phone Extractor API](#website-email-phone-extractor-api) | `/v2/website/email_phone_extractor` | 100 | Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms. |
+| [Website Rendering API](#website-rendering-api) | `/v2/website/rendering` | 200 | Render JavaScript-heavy pages in a headless browser and return post-render HTML. Use when Crawler returns empty DOM; escalate to WebUnlocker if bot protection blocks the session. |
+| [Website Screenshot API](#website-screenshot-api) | `/v2/website/screenshot` | 200 | Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup. |
+| [Website Technology API](#website-technology-api) | `/v2/website/technology` | 100 | Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight. |
+| [Website WebUnlocker API](#website-webunlocker-api) | `/v2/website/webunlocker` | 300 | Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains. Combines browser rendering and unlock tooling; use after Crawler and Rendering fail. |
 
 ## Table of contents
 
@@ -64,7 +64,7 @@ pip install requests        # Python
 
 Detect which anti-bot protection protects a website before you scrape. Get the vendor, confidence level, and matching clues from a single URL check.
 
-`GET https://api.piloterr.com/v2/website/antibot` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET https://api.piloterr.com/v2/website/antibot` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -168,7 +168,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice for static or server-rendered HTML; use Rendering or WebUnlocker when JS or anti-bot blocks you.
 
-`GET | POST https://api.piloterr.com/v2/website/crawler` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/crawler` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -247,7 +247,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms.
 
-`GET | POST https://api.piloterr.com/v2/website/email_phone_extractor` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/email_phone_extractor` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -377,7 +377,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Render JavaScript-heavy pages in a headless browser and return post-render HTML. Use when Crawler returns empty DOM; escalate to WebUnlocker if bot protection blocks the session.
 
-`GET | POST https://api.piloterr.com/v2/website/rendering` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/rendering` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -459,7 +459,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup.
 
-`GET | POST https://api.piloterr.com/v2/website/screenshot` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/screenshot` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -564,7 +564,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight.
 
-`GET | POST https://api.piloterr.com/v2/website/technology` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/technology` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -672,7 +672,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains. Combines browser rendering and unlock tooling; use after Crawler and Rendering fail.
 
-`GET | POST https://api.piloterr.com/v2/website/webunlocker` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/website/webunlocker` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -789,7 +789,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/website/antibot` **1**, `/v2/website/crawler` **1**, `/v2/website/email_phone_extractor` **1**, `/v2/website/rendering` **2**, `/v2/website/screenshot` **2**, `/v2/website/technology` **1**, `/v2/website/webunlocker` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/website/antibot` **100**, `/v2/website/crawler` **100**, `/v2/website/email_phone_extractor` **100**, `/v2/website/rendering` **200**, `/v2/website/screenshot` **200**, `/v2/website/technology` **100**, `/v2/website/webunlocker` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Website Scraping API return?
 
