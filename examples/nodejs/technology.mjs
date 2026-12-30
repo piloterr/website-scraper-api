@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node technology.mjs
 
 const params = new URLSearchParams({
-  "query": "https://example.com",
+  "query": "https://github.com",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/website/technology?${params}`, {

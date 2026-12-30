@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php email_phone_extractor.php
 
 $params = http_build_query([
-    'query' => 'https://www.hexa.cc',
+    'query' => 'https://www.hexa.com',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/website/email_phone_extractor?' . $params);

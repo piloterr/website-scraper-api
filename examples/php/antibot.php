@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php antibot.php
 
 $params = http_build_query([
-    'query' => 'https://www.example.com',
+    'query' => 'https://www.crunchbase.com/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/website/antibot?' . $params);

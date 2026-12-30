@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php technology.php
 
 $params = http_build_query([
-    'query' => 'https://example.com',
+    'query' => 'https://github.com',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/website/technology?' . $params);

@@ -1,32 +1,32 @@
 <p align="center">
-  <a href="https://www.piloterr.com"><img src="images/banner.png" alt="Website Scraping API by Piloterr – scrape Website Scraping data as JSON" width="100%"></a>
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-scraper-api"><img src="images/banner.png" alt="Website Scraping API by Piloterr – scrape Website Scraping data as JSON" width="100%"></a>
 </p>
 
 # Website Scraping API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Piloterr Website Scraping API** lets you extract public data from Website Scraping as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Website Antibot API** — Detect which anti-bot protection protects a website before you scrape.
-- **Website Crawler API** — Fetch public pages with fast HTTP crawling (no JavaScript).
-- **Website Email Phone Extractor API** — Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms.
-- **Website Rendering API** — Render JavaScript-heavy pages in a headless browser and return post-render HTML.
-- **Website Screenshot API** — Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup.
-- **Website Technology API** — Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight.
-- **Website WebUnlocker API** — Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains.
+- **Website Antibot API** — Detect which anti-bot protection guards a website before you scrape it: vendor, confidence level and matching clues from one URL or domain.
+- **Website Crawler API** — Fetch the HTML of a public page over fast HTTP, without JavaScript, from its URL.
+- **Website Email Phone Extractor API** — Extract emails, phone numbers, contact pages and social profile links from a web page URL, to enrich company records and prospect lists.
+- **Website Rendering API** — Load a URL in a headless browser and get the HTML after JavaScript has run, for scraping single page apps and dynamic pages.
+- **Website Screenshot API** — Screenshot API that captures any webpage URL as a PNG, JPEG, WebP or PDF file, for previews, QA checks, reporting, monitoring and archiving.
+- **Website Technology API** — Detect the CMS, frameworks, analytics, CDN and security tools behind a website from its URL, for competitive analysis and lead qualification.
+- **Website WebUnlocker API** — Fetch the HTML of an allowlisted website protected by anti-bot systems from its URL, for scraping product pages, listings and prices.
 
 Use it to render, unlock, crawl or enrich any website or domain without running your own scraping infrastructure.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Website Antibot API](#website-antibot-api) | `/v2/website/antibot` | 100 | Detect which anti-bot protection protects a website before you scrape. Get the vendor, confidence level, and matching clues from a single URL check. |
-| [Website Crawler API](#website-crawler-api) | `/v2/website/crawler` | 100 | Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice for static or server-rendered HTML; use Rendering or WebUnlocker when JS or anti-bot blocks you. |
-| [Website Email Phone Extractor API](#website-email-phone-extractor-api) | `/v2/website/email_phone_extractor` | 100 | Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms. |
-| [Website Rendering API](#website-rendering-api) | `/v2/website/rendering` | 200 | Render JavaScript-heavy pages in a headless browser and return post-render HTML. Use when Crawler returns empty DOM; escalate to WebUnlocker if bot protection blocks the session. |
-| [Website Screenshot API](#website-screenshot-api) | `/v2/website/screenshot` | 200 | Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup. |
-| [Website Technology API](#website-technology-api) | `/v2/website/technology` | 100 | Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight. |
-| [Website WebUnlocker API](#website-webunlocker-api) | `/v2/website/webunlocker` | 300 | Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains. Combines browser rendering and unlock tooling; use after Crawler and Rendering fail. |
+| [Website Antibot API](#website-antibot-api) | `/v2/website/antibot` | 100 | Detect which anti-bot protection guards a website before you scrape it |
+| [Website Crawler API](#website-crawler-api) | `/v2/website/crawler` | 100 | Fetch the HTML of a public page over fast HTTP, without JavaScript, from its URL. The first choice for static or server-rendered sites. |
+| [Website Email Phone Extractor API](#website-email-phone-extractor-api) | `/v2/website/email_phone_extractor` | 100 | Extract emails, phone numbers, contact pages and social profile links from a web page URL, to enrich company records and prospect lists. |
+| [Website Rendering API](#website-rendering-api) | `/v2/website/rendering` | 200 | Load a URL in a headless browser and get the HTML after JavaScript has run, for scraping single page apps and dynamic pages. |
+| [Website Screenshot API](#website-screenshot-api) | `/v2/website/screenshot` | 200 | Screenshot API that captures any webpage URL as a PNG, JPEG, WebP or PDF file, for previews, QA checks, reporting, monitoring and archiving. |
+| [Website Technology API](#website-technology-api) | `/v2/website/technology` | 100 | Detect the CMS, frameworks, analytics, CDN and security tools behind a website from its URL, for competitive analysis and lead qualification. |
+| [Website WebUnlocker API](#website-webunlocker-api) | `/v2/website/webunlocker` | 300 | Fetch the HTML of an allowlisted website protected by anti-bot systems from its URL, for scraping product pages, listings and prices. |
 
 ## Table of contents
 
@@ -48,7 +48,7 @@ Use it to render, unlock, crawl or enrich any website or domain without running 
 
 ## How it works
 
-1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com).
+1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api).
 2. **Send a `GET` (or `POST`) request** to `https://api.piloterr.com/v2/...` with the header `x-api-key: YOUR_API_KEY`.
 3. **Receive structured JSON** — Piloterr handles rendering, proxies, retries and parsing.
 
@@ -62,7 +62,7 @@ pip install requests        # Python
 
 ## Website Antibot API
 
-Detect which anti-bot protection protects a website before you scrape. Get the vendor, confidence level, and matching clues from a single URL check.
+Detect which anti-bot protection guards a website before you scrape it: vendor, confidence level and matching clues from one URL or domain.
 
 `GET https://api.piloterr.com/v2/website/antibot` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -70,8 +70,8 @@ Detect which anti-bot protection protects a website before you scrape. Get the v
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Full URL or domain name to analyze for anti-bot protection. Must be a valid hostname. |
-| `timeout` | number | — | Maximum request timeout in seconds. Defaults to `15`. |
+| `query` | string | ✅ | Full URL or domain name to analyze for anti-bot protection. Without a scheme, https is assumed. |
+| `timeout` | number | — | Seconds to wait for the site to answer. Defaults to 15. |
 
 ### Python example
 
@@ -84,7 +84,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/website/antibot",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "https://www.example.com",
+        "query": "https://www.crunchbase.com/",
     },
     timeout=120,
 )
@@ -111,7 +111,7 @@ type WebsiteAntibot = {
 };
 
 const params = new URLSearchParams({
-  "query": "https://www.example.com",
+  "query": "https://www.crunchbase.com/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/website/antibot?${params}`, {
@@ -140,7 +140,7 @@ Example response from the API reference, abridged — real values depend on the 
     {
       "vendor": "cloudflare",
       "evidence": [
-        "Header cf-ray: a1da70864ed39e6f-CDG",
+        "Header cf-ray: a7112eee7b6c2a25-CDG",
         "Header cf-cache-status: HIT"
       ],
       "confidence": "high"
@@ -154,19 +154,19 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `status` | integer |  |
-| `vendor` | string |  |
-| `final_url` | string |  |
-| `confidence` | string |  |
-| `detections[]` | object[] |  |
+| `status` | integer | HTTP status code answered by the target site, such as 200 or 403. |
+| `vendor` | string | Strongest protection detected, or none when nothing matched. |
+| `final_url` | string | URL reached after redirects. |
+| `confidence` | string | Confidence of the main vendor: high, medium or low. Null when vendor is none. |
+| `detections[]` | object[] | Every match, strongest first, each with vendor, confidence and evidence (the headers, cookies or page markers that matched). |
 | `detections[].vendor` | string |  |
 | `detections[].evidence` | string[] |  |
 | `detections[].confidence` | string |  |
-| `requested_url` | string |  |
+| `requested_url` | string | URL that was analyzed, with its scheme. |
 
 ## Website Crawler API
 
-Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice for static or server-rendered HTML; use Rendering or WebUnlocker when JS or anti-bot blocks you.
+Fetch the HTML of a public page over fast HTTP, without JavaScript, from its URL. The first choice for static or server-rendered sites.
 
 `GET | POST https://api.piloterr.com/v2/website/crawler` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -174,9 +174,9 @@ Fetch public pages with fast HTTP crawling (no JavaScript). Best first choice fo
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | A public website URL to fetch with the Crawler engine (HTTP only, no JavaScript). Must include `http://` or `https://`. |
-| `allow_redirects` | boolean | — | Controls whether the crawler should follow HTTP redirects. |
-| `return_page_source` | boolean | — | Controls whether the response returns the raw, unprocessed HTML source of the page. |
+| `query` | string | ✅ | A public website URL to fetch over plain HTTP, without JavaScript. Must include http:// or https://. |
+| `allow_redirects` | boolean | — | Whether to follow HTTP redirects. Defaults to true. With false, a redirecting URL returns an error. |
+| `return_page_source` | boolean | — | false (default) returns the HTML itself; true returns a JSON object with the HTML in the return field. |
 
 ### Python example
 
@@ -202,7 +202,9 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ### TypeScript example
 
 ```typescript
-type WebsiteCrawler = string;
+type WebsiteCrawler = {
+  return?: string;
+};
 
 const params = new URLSearchParams({
   "query": "https://example.com",
@@ -235,17 +237,18 @@ Content-Type: application/json
 Example response from the API reference, abridged — real values depend on the page you scrape.
 
 ```json
-"<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><st…"
+"<html><head></head><body><header>\n<title>http://info.cern.ch</title>\n</header>\n\n<h1>http://info.cern.ch - home of the first website</h1>\n…"
 ```
 
 ### Response fields
 
 | Field | Type | Description |
 |---|---|---|
+| `return` | string | HTML of the page, present when return_page_source is true. Otherwise the response body is the HTML itself. |
 
 ## Website Email Phone Extractor API
 
-Extract emails and phone numbers from websites for comprehensive contact details, including social media profiles across 12+ platforms.
+Extract emails, phone numbers, contact pages and social profile links from a web page URL, to enrich company records and prospect lists.
 
 `GET | POST https://api.piloterr.com/v2/website/email_phone_extractor` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -253,8 +256,8 @@ Extract emails and phone numbers from websites for comprehensive contact details
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | A website URL to crawl for contact information. Must include the `http://` or `https://` protocol. The crawler will follow internal links ("a" anchors) to find contact details across the site. |
-| `country_code` | string | — | An ISO 3166-1 alpha-2 country code used to improve the accuracy of phone number validation and parsing. |
+| `query` | string | ✅ | URL of the page to read, with http:// or https://. Only this page is read. |
+| `country_code` | string | — | ISO 3166-1 alpha-2 country code of the site. Accepted, but it does not currently change the results. |
 
 ### Python example
 
@@ -267,7 +270,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/website/email_phone_extractor",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "https://www.hexa.cc",
+        "query": "https://www.hexa.com",
     },
     timeout=120,
 )
@@ -298,7 +301,7 @@ type WebsiteEmailPhoneExtractor = {
 };
 
 const params = new URLSearchParams({
-  "query": "https://www.hexa.cc",
+  "query": "https://www.hexa.com",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/website/email_phone_extractor?${params}`, {
@@ -319,7 +322,7 @@ POST https://api.piloterr.com/v2/website/email_phone_extractor
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "https://www.hexa.cc"}
+{"query": "https://www.hexa.com"}
 ```
 </details>
 
@@ -358,24 +361,24 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `emails` | string[] |  |
-| `contact_pages` | any[] |  |
-| `phone_numbers` | any[] |  |
-| `reddit_profiles` | any[] |  |
-| `tiktok_profiles` | any[] |  |
-| `twitter_profiles` | string[] |  |
-| `youtube_channels` | any[] |  |
-| `facebook_profiles` | any[] |  |
-| `linkedin_profiles` | string[] |  |
-| `snapchat_profiles` | any[] |  |
-| `telegram_channels` | any[] |  |
-| `instagram_profiles` | string[] |  |
-| `pinterest_profiles` | any[] |  |
-| `crunchbase_profiles` | any[] |  |
+| `emails` | string[] | Email addresses found in the links of the page. |
+| `contact_pages` | any[] | URLs of contact pages linked from the page. |
+| `phone_numbers` | any[] | Numbers from tel: links, each with number (digits only) and valid. |
+| `reddit_profiles` | any[] | Reddit user links. |
+| `tiktok_profiles` | any[] | TikTok links. |
+| `twitter_profiles` | string[] | X (Twitter) links. |
+| `youtube_channels` | any[] | YouTube channel links (youtube.com/channel/ addresses). |
+| `facebook_profiles` | any[] | Facebook links. |
+| `linkedin_profiles` | string[] | LinkedIn profile or company page links. |
+| `snapchat_profiles` | any[] | Snapchat links. |
+| `telegram_channels` | any[] | Telegram (t.me) links. |
+| `instagram_profiles` | string[] | Instagram links. |
+| `pinterest_profiles` | any[] | Pinterest links. |
+| `crunchbase_profiles` | any[] | Crunchbase links. |
 
 ## Website Rendering API
 
-Render JavaScript-heavy pages in a headless browser and return post-render HTML. Use when Crawler returns empty DOM; escalate to WebUnlocker if bot protection blocks the session.
+Load a URL in a headless browser and get the HTML after JavaScript has run, for scraping single page apps and dynamic pages.
 
 `GET | POST https://api.piloterr.com/v2/website/rendering` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -383,12 +386,12 @@ Render JavaScript-heavy pages in a headless browser and return post-render HTML.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | A public website URL to render in a headless browser. Must include `http://` or `https://`. |
-| `wait_in_seconds` | number | — | Number of seconds to wait after page load before returning the rendered HTML. Useful for pages with delayed rendering or animations. |
-| `wait_for` | string | — | A CSS or XPath selector to wait for before returning the rendered HTML. The headless browser will hold the response until the specified element appears in the DOM. |
-| `block_ads` | boolean | — | Controls whether the headless browser should block ad requests during rendering. |
-| `timeout` | number | — | Maximum number of seconds to wait for the page to fully load before returning whatever has been rendered so far. |
-| `return_page_source` | boolean | — | When true, return {"result": html} instead of the raw HTML string. A proxy error page is still an error and is not returned. |
+| `query` | string | ✅ | Full URL of the page to render, with http or https. Example: ``` https://example.com ``` |
+| `wait_in_seconds` | number | — | Extra wait in seconds after loading, from 0 to 30. Example: ``` 5 ``` |
+| `wait_for` | string | — | CSS selector of an element to wait for. Example: ``` #loading-container ``` |
+| `block_ads` | boolean | — | Ad blocking flag (default false). Example: ``` false ``` |
+| `timeout` | number | — | Time limit of the render in seconds (default 30). Example: ``` 30 ``` |
+| `return_page_source` | boolean | — | When true, return the HTML inside a JSON object in the result field instead of the raw HTML string. An error page is still reported as an error. Example: ``` true ``` |
 
 ### Python example
 
@@ -414,7 +417,9 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ### TypeScript example
 
 ```typescript
-type WebsiteRendering = string;
+type WebsiteRendering = {
+  result?: string;
+};
 
 const params = new URLSearchParams({
   "query": "https://example.com",
@@ -454,10 +459,11 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
+| `result` | string | Rendered HTML, only when return_page_source is true. By default the whole response body is the HTML string itself. |
 
 ## Website Screenshot API
 
-Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for previews, QA, reporting, monitoring, and archiving no headless setup.
+Screenshot API that captures any webpage URL as a PNG, JPEG, WebP or PDF file, for previews, QA checks, reporting, monitoring and archiving.
 
 `GET | POST https://api.piloterr.com/v2/website/screenshot` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -466,34 +472,34 @@ Browser-like Screenshot API that captures webpages as PNG/JPEG/WebP or PDF for p
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `url` | string | ✅ | The URL of the webpage to capture. Examples: ``` https://www.amazon.com/s?k=pokemon ``` |
-| `format` | string (`jpeg`, `jpg`, `pdf`, `png`, `webp`) | — | The output format of the screenshot. |
-| `device` | string (`galaxy_fold4`, `galaxy_s23`, `galaxy_s23_ultra`, `galaxy_s8`, `huawei_mate_50_pro`, `huawei_p60_pro`) | — | The device type to emulate for the screenshot. |
+| `format` | string (`jpeg`, `jpg`, `pdf`, `png`, `webp`) | — | The output format of the screenshot: webp, jpeg, jpg, png or pdf. Example: ``` png ``` |
+| `device` | string (`galaxy_fold4`, `galaxy_s23`, `galaxy_s23_ultra`, `galaxy_s8`, `huawei_mate_50_pro`, `huawei_p60_pro`) | — | The device type to emulate, picked from the list of iPhone, iPad, Galaxy, Pixel, Redmi and Huawei models. Example: ``` iphone_14_pro ``` |
 | `full_page` | boolean | — | Capture the entire page instead of just the visible viewport. |
 | `full_page_scroll` | boolean | — | Scroll the page to fully load lazy-loaded elements before capturing a full-page screenshot. |
-| `full_page_scroll_duration` | number | — | Time in milliseconds for scrolling before capturing the full page. |
-| `viewport_width` | number | — | The width of the browser viewport in pixels. |
-| `viewport_height` | number | — | The height of the browser viewport in pixels. |
-| `scale_factor` | number | — | The scale factor for high-resolution screenshots. |
-| `image_quality` | string | — | Generate images with custom quality settings. |
-| `selector` | string | — | Capture a specific element on the page instead of the full viewport. |
-| `cache` | boolean | — | Cache the response. |
-| `cache_ttl` | number | — | Cache the response for a custom TTL (in seconds). |
-| `remove_selectors` | string | — | A comma-separated list of elements to hide before capturing (e.g., ads, popups). |
+| `full_page_scroll_duration` | number | — | Time in milliseconds for scrolling before capturing the full page. Example: ``` 400 ``` |
+| `viewport_width` | number | — | The width of the browser viewport in pixels. Example: ``` 1280 ``` |
+| `viewport_height` | number | — | The height of the browser viewport in pixels. Example: ``` 1024 ``` |
+| `scale_factor` | number | — | The scale factor for high-resolution screenshots. Example: ``` 2 ``` |
+| `image_quality` | string | — | Custom quality for jpeg and webp output. Example: ``` 80 ``` |
+| `selector` | string | — | CSS selector of one element to capture instead of the full viewport. Example: ``` .product-card ``` |
+| `cache` | boolean | — | Serve the stored capture again while it lives, instead of taking a new screenshot at every call. false by default; the lifetime is set with cache_ttl. |
+| `cache_ttl` | number | — | Custom cache lifetime in seconds, from 3600 to 2592000. Example: ``` 86400 ``` |
+| `remove_selectors` | string | — | Comma-separated CSS selectors of elements to hide before capturing. Example: ``` .element-1, .element-2 ``` |
 | `remove_cookie_banners` | boolean | — | Automatically remove cookie banners before capturing. |
 | `remove_ads` | boolean | — | Automatically remove ads before capturing. |
-| `block_resources` | string (`document`, `eventsource`, `fetch`, `font`, `image`, `manifest`) | — | Comma-separated list of resource types to block (e.g., “image,stylesheet,font”). |
-| `block_urls` | string | — | Comma-separated list of URL patterns to block (e.g., “analytics,tracking,advertisement”). |
-| `delay` | number | — | Delay in seconds before capturing the screenshot. |
-| `wait_until` | array (`domcontentloaded`, `load`, `networkidle0`, `networkidle2`) | — | Define when to capture. |
-| `wait_for_selector` | string | — | Wait for a specific element to appear before taking the screenshot. |
-| `proxy` | string | — | Specify a proxy server to route your request through. |
-| `s3_secret_key` | string | — | AWS S3 secret access key. |
-| `s3_access_key_id` | string | — | AWS S3 access key ID. |
-| `s3_bucket` | string | — | The S3 bucket name where the screenshot will be uploaded. |
-| `s3_object_key` | string | — | The filename for the S3 object (auto-generated if not provided). |
-| `s3_region` | string | — | AWS S3 region for storage. |
-| `storage_endpoint` | string | — | Leave this field empty for AWS S3. Only specify a value if required. S3-compatible storage services are supported, for example, use https://<accountId>.r2.cloudflarestorage.com for Cloudflare R2. |
-| `s3_url` | boolean | — | Use S3 storage for screenshots. The S3 URL will be returned in the response. |
+| `block_resources` | string (`document`, `eventsource`, `fetch`, `font`, `image`, `manifest`) | — | Comma-separated resource types to block, to load pages faster: document, stylesheet, image, media, font, script, texttrack, xhr, fetch, eventsource, websocket, manifest or other. Example: ``` image,stylesheet,font ``` |
+| `block_urls` | string | — | Comma-separated URL patterns or domains to block. Example: ``` analytics,tracking,advertisement ``` |
+| `delay` | number | — | Delay in seconds before capturing, from 0 to 10. Example: ``` 3 ``` |
+| `wait_until` | array (`domcontentloaded`, `load`, `networkidle0`, `networkidle2`) | — | Page event to wait for before capturing: networkidle2, load, domcontentloaded or networkidle0. Example: ``` networkidle2 ``` |
+| `wait_for_selector` | string | — | Wait for this element to appear before capturing. Example: ``` .my-element ``` |
+| `proxy` | string | — | Proxy to route the request through (HTTP, HTTPS or SOCKS5). Format: ``` http://username:password@proxy.com:PORT ``` |
+| `s3_secret_key` | string | — | Secret access key of the S3-compatible storage that receives the captured file. Pair it with the other s3_* fields; leave them all empty to get the file in the response body. |
+| `s3_access_key_id` | string | — | Access key ID of the S3-compatible storage that receives the captured file. Pair it with the other s3_* fields; leave them all empty to get the file in the response body. |
+| `s3_bucket` | string | — | The S3 bucket where the screenshot is uploaded. Example: ``` my-screenshots ``` |
+| `s3_object_key` | string | — | The filename of the S3 object (auto-generated if not provided). Example: ``` home-page.png ``` |
+| `s3_region` | string | — | AWS S3 region for storage. Example: ``` eu-west-1 ``` |
+| `storage_endpoint` | string | — | Leave empty for AWS S3. Set it only for an S3-compatible storage service, such as Cloudflare R2. Example: ``` https://ACCOUNT_ID.r2.cloudflarestorage.com ``` |
+| `s3_url` | boolean | — | Use S3 storage for screenshots. The S3 URL is returned in the response. |
 
 ### Python example
 
@@ -519,7 +525,9 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ### TypeScript example
 
 ```typescript
-type WebsiteScreenshot = Record<string, unknown>;
+type WebsiteScreenshot = {
+  body?: string;
+};
 
 const params = new URLSearchParams({
   "url": "https://www.amazon.com/s?k=pokemon",
@@ -552,17 +560,20 @@ Content-Type: application/json
 Response shape with placeholder values — field names follow the API reference.
 
 ```json
-"example"
+{
+  "body": "example"
+}
 ```
 
 ### Response fields
 
 | Field | Type | Description |
 |---|---|---|
+| `body` | string | The response body is the captured file itself (PNG, JPEG, WebP or PDF), with the matching content type. It is not JSON. |
 
 ## Website Technology API
 
-Identify the technologies behind any website CMS, frameworks, analytics, CDN, hosting, and more, for competitive market analysis and technological insight.
+Detect the CMS, frameworks, analytics, CDN and security tools behind a website from its URL, for competitive analysis and lead qualification.
 
 `GET | POST https://api.piloterr.com/v2/website/technology` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -570,8 +581,8 @@ Identify the technologies behind any website CMS, frameworks, analytics, CDN, ho
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | A website URL to analyze for technology stack detection. Must include the `http://` or `https://` protocol. |
-| `mode` | string | — | Controls the level of detail returned in the technology detection response. |
+| `query` | string | ✅ | Website URL to analyze, including the http or https protocol. Example: ``` https://github.com ``` |
+| `mode` | string | — | Level of detail: expert (default) returns confidence scores, versions, CPE identifiers, categories and descriptions; simple returns the CMS, URL statuses and technology names. Example: ``` simple ``` |
 
 ### Python example
 
@@ -584,7 +595,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/website/technology",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "https://example.com",
+        "query": "https://github.com",
     },
     timeout=120,
 )
@@ -611,7 +622,7 @@ type WebsiteTechnology = {
 };
 
 const params = new URLSearchParams({
-  "query": "https://example.com",
+  "query": "https://github.com",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/website/technology?${params}`, {
@@ -632,7 +643,7 @@ POST https://api.piloterr.com/v2/website/technology
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "https://example.com"}
+{"query": "https://github.com"}
 ```
 </details>
 
@@ -662,15 +673,15 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `cms` | string |  |
-| `urls` | object |  |
+| `cms` | string | Detected content management system, returned in simple mode only. |
+| `urls` | object | URLs visited during the analysis, each with its HTTP status code. |
 | `urls.https://piloterr.com/` | object |  |
 | `urls.https://www.piloterr.com/` | object |  |
-| `technologies` | string[] |  |
+| `technologies` | string[] | Detected technologies: objects with name, slug, description, confidence, version, website, icon, cpe, rootPath and categories in expert mode, or plain names in  |
 
 ## Website WebUnlocker API
 
-Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on whitelisted domains. Combines browser rendering and unlock tooling; use after Crawler and Rendering fail.
+Fetch the HTML of an allowlisted website protected by anti-bot systems from its URL, for scraping product pages, listings and prices.
 
 `GET | POST https://api.piloterr.com/v2/website/webunlocker` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -678,9 +689,9 @@ Bypass advanced anti-bot systems (Cloudflare, DataDome, Akamai, PerimeterX) on w
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | A public website URL to unlock with the WebUnlocker engine. Must include `http://` or `https://`. The target domain must be on Piloterr's approved whitelist. |
-| `allow_redirects` | boolean | — | Controls whether the WebUnlocker engine should follow HTTP redirects. |
-| `return_page_source` | boolean | — | Controls whether the response returns the raw, unprocessed HTML source of the page. |
+| `query` | string | ✅ | Full URL of the page to fetch, on an allowlisted domain. Example: ``` https://www.norauto.fr/t/pneu/w-185-h-55-r-14/ete-s/80-l-h-q.html ``` |
+| `allow_redirects` | boolean | — | Follow redirects (default true). When false, a redirect is reported as an error. Example: ``` true ``` |
+| `return_page_source` | boolean | — | When true, return the HTML inside a JSON object in the return field instead of the raw HTML string. Example: ``` true ``` |
 
 ### Python example
 
@@ -706,7 +717,9 @@ print(json.dumps(data, indent=2, ensure_ascii=False)[:2000])
 ### TypeScript example
 
 ```typescript
-type WebsiteWebunlocker = string;
+type WebsiteWebunlocker = {
+  return?: string;
+};
 
 const params = new URLSearchParams({
   "query": "https://www.norauto.fr/t/pneu/w-185-h-55-r-14/ete-s/80-l-h-q.html",
@@ -746,6 +759,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
+| `return` | string | HTML of the page, only when return_page_source is true. By default the whole response body is the HTML string itself. |
 
 ## Code examples in other languages
 
@@ -774,7 +788,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **No infrastructure** — no proxies, headless browsers or CAPTCHA solving to run yourself.
 - **Structured JSON** — stable, documented fields instead of brittle HTML selectors.
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
-- **One API key, hundreds of sources** — Website Scraping plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
+- **One API key, hundreds of sources** — Website Scraping plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
 - **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
@@ -790,11 +804,11 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/website/antibot` **100**, `/v2/website/crawler` **100**, `/v2/website/email_phone_extractor` **100**, `/v2/website/rendering` **200**, `/v2/website/screenshot` **200**, `/v2/website/technology` **100**, `/v2/website/webunlocker` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/website/antibot` **100**, `/v2/website/crawler` **100**, `/v2/website/email_phone_extractor` **100**, `/v2/website/rendering` **200**, `/v2/website/screenshot` **200**, `/v2/website/technology` **100**, `/v2/website/webunlocker` **300**. See the [Piloterr website](https://www.piloterr.com?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api) for plans.
 
 ### What data does the Website Scraping API return?
 
-Each endpoint returns structured JSON: **Website Antibot** — `status`, `vendor`, `final_url`, `confidence`, `detections[]`, `detections[].vendor`; **Website Crawler** — see the reference; **Website Email Phone Extractor** — `emails`, `contact_pages`, `phone_numbers`, `reddit_profiles`, `tiktok_profiles`, `twitter_profiles`; **Website Rendering** — see the reference.
+Each endpoint returns structured JSON: **Website Antibot** — `status`, `vendor`, `final_url`, `confidence`, `detections[]`, `detections[].vendor`; **Website Crawler** — `return`; **Website Email Phone Extractor** — `emails`, `contact_pages`, `phone_numbers`, `reddit_profiles`, `tiktok_profiles`, `twitter_profiles`; **Website Rendering** — `result`.
 
 ### Can I get the raw HTML instead of JSON?
 
@@ -829,20 +843,20 @@ Use Piloterr from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Piloterr Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library).
-- 🔑 [Get your API key](https://app.piloterr.com).
+- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api).
+- 🔑 [Get your API key](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=website-scraper-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.piloterr.com">
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-scraper-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Piloterr" height="32">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.piloterr.com">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
+  <sub>Built by <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-scraper-api">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
 </p>
 
 <sub>Website Scraping is a trademark of its respective owner. This repository is not affiliated with or endorsed by Website Scraping. Examples are released under the MIT license.</sub>

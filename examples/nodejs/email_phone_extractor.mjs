@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node email_phone_extractor.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.hexa.cc",
+  "query": "https://www.hexa.com",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/website/email_phone_extractor?${params}`, {

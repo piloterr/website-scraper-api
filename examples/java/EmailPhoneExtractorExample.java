@@ -14,7 +14,7 @@ public class EmailPhoneExtractorExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.hexa.cc");
+        String query = "query=" + enc("https://www.hexa.com");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/website/email_phone_extractor?" + query))
